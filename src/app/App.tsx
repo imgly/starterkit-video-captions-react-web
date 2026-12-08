@@ -92,7 +92,7 @@ export function App({ editorConfig }: AppProps) {
             ]
           );
 
-          cesdk.ui.openPanel('//ly.img.panel/inspector/caption');
+          cesdk.panels.open('ly.img.panel.caption');
           break;
         }
         case 'blank': {
@@ -119,7 +119,7 @@ export function App({ editorConfig }: AppProps) {
             ]
           );
 
-          cesdk.ui.openPanel('//ly.img.panel/inspector/caption');
+          cesdk.panels.open('ly.img.panel.caption');
           break;
         }
         case 'import': {
@@ -147,7 +147,7 @@ export function App({ editorConfig }: AppProps) {
             ]
           );
 
-          cesdk.ui.openPanel('//ly.img.panel/inspector/caption');
+          cesdk.panels.open('ly.img.panel.caption');
           break;
         }
         case 'pre-captioned': {
@@ -186,7 +186,7 @@ export function App({ editorConfig }: AppProps) {
             ]
           );
 
-          cesdk.ui.openPanel('//ly.img.panel/inspector/caption');
+          cesdk.panels.open('ly.img.panel.caption');
           break;
         }
       }
