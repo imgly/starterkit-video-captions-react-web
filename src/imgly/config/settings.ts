@@ -21,6 +21,9 @@ import type { CreativeEngine } from '@cesdk/cesdk-js';
  * @param engine - The CreativeEngine instance to configure
  */
 export function setupSettings(engine: CreativeEngine): void {
+  // New transitions keep clip timing fixed.
+  engine.editor.setSetting('clip/defaultTransitionOverlapEnabled', false);
+
   // ============================================================================
   // CONTROL GIZMO SETTINGS
   // Configure the visual handles that appear when blocks are selected

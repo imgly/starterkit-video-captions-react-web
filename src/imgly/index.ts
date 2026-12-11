@@ -24,6 +24,7 @@ import {
   PagePresetsAssetSource,
   StickerAssetSource,
   TextComponentAssetSource,
+  TransitionsAssetSource,
   TypefaceAssetSource,
   TextAssetSource,
   VectorShapeAssetSource,
@@ -63,6 +64,9 @@ export async function initVideoCaptionsAutocaptionEditor(
   await Promise.all([
     cesdk.addPlugin(new BlurAssetSource()),
     cesdk.addPlugin(new CaptionPresetsAssetSource()),
+
+    // Transition presets for the cuts between clips
+    cesdk.addPlugin(new TransitionsAssetSource()),
     cesdk.addPlugin(new ImageColorsAssetSource()),
     cesdk.addPlugin(new ColorPaletteAssetSource()),
     cesdk.addPlugin(new CropPresetsAssetSource()),
@@ -130,6 +134,9 @@ export async function initVideoCaptionsBlankEditor(cesdk: CreativeEditorSDK) {
   await Promise.all([
     cesdk.addPlugin(new BlurAssetSource()),
     cesdk.addPlugin(new CaptionPresetsAssetSource()),
+
+    // Transition presets for the cuts between clips
+    cesdk.addPlugin(new TransitionsAssetSource()),
     cesdk.addPlugin(new ImageColorsAssetSource()),
     cesdk.addPlugin(new ColorPaletteAssetSource()),
     cesdk.addPlugin(new CropPresetsAssetSource()),
@@ -194,6 +201,9 @@ export async function initVideoCaptionsImportEditor(cesdk: CreativeEditorSDK) {
   await Promise.all([
     cesdk.addPlugin(new BlurAssetSource()),
     cesdk.addPlugin(new CaptionPresetsAssetSource()),
+
+    // Transition presets for the cuts between clips
+    cesdk.addPlugin(new TransitionsAssetSource()),
     cesdk.addPlugin(new ImageColorsAssetSource()),
     cesdk.addPlugin(new ColorPaletteAssetSource()),
     cesdk.addPlugin(new CropPresetsAssetSource()),
@@ -261,6 +271,9 @@ export async function initVideoCaptionsPreCaptionedEditor(
   await Promise.all([
     cesdk.addPlugin(new BlurAssetSource()),
     cesdk.addPlugin(new CaptionPresetsAssetSource()),
+
+    // Transition presets for the cuts between clips
+    cesdk.addPlugin(new TransitionsAssetSource()),
     cesdk.addPlugin(new ImageColorsAssetSource()),
     cesdk.addPlugin(new ColorPaletteAssetSource()),
     cesdk.addPlugin(new CropPresetsAssetSource()),
